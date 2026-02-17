@@ -1,3 +1,5 @@
+Here's a mermaid diagram of the current working of the reconcile loop, some error handling has been left off to make it more legible
+
 ```mermaid
 graph TD
     A[Start Reconcile] --> B
