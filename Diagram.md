@@ -1,5 +1,5 @@
-graph TD
 ```mermaid
+graph TD
     A[Start Reconcile] --> B
     
     %% Is being deleted?
